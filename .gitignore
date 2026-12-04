@@ -1,0 +1,14 @@
+﻿# 压测产物与临时导出（属于具体项目，不属于协作框架）
+bench/*.sql
+bench/*.json
+bench/*.out
+bench/lib/
+*.log
+*.err
+runtime/
+runs/
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
